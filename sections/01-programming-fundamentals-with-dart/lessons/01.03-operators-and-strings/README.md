@@ -1,6 +1,6 @@
 # 1.3 · Operators & strings
 
-**Section 1** · ⏱️ 6:33
+**Section 1** · ⏱️ 6:33 · [▶ Watch on YouTube](https://youtu.be/P1fIsy-V2LE)
 
 Today: operators. The symbols that calculate, compare, and combine values.
 

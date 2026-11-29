@@ -1,6 +1,6 @@
 # 3.3 · Building an app from scratch
 
-**Section 3** · ⏱️ 6:40
+**Section 3** · ⏱️ 6:40 · ▶ video coming soon
 
 ## Code
 

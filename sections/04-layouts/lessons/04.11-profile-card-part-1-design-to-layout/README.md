@@ -1,6 +1,6 @@
 # 4.11 · Profile Card UI, part 1: from design to layout
 
-**Section 4** · ⏱️ 6:42
+**Section 4** · ⏱️ 6:42 · ▶ video coming soon
 
 Project time! Over two lessons, we'll build a complete profile screen, using everything from this section. Today, part one: from a design, to a working layout.
 

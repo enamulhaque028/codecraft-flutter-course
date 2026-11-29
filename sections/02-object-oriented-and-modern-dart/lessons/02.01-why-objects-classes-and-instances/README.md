@@ -1,6 +1,6 @@
 # 2.1 · Why objects? Classes & instances
 
-**Section 2** · ⏱️ 7:00
+**Section 2** · ⏱️ 7:00 · [▶ Watch on YouTube](https://youtu.be/Jq9RLQY25ww)
 
 Section Two starts here. In this lesson we group data and behaviour together, with classes and objects.
 

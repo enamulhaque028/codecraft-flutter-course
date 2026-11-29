@@ -1,6 +1,6 @@
 # 4.7 · ListView & ListView.builder
 
-**Section 4** · ⏱️ 5:48
+**Section 4** · ⏱️ 5:48 · ▶ video coming soon
 
 Almost every app is a list. Chats, emails, products, settings. In this lesson we'll make content scroll, and then make it fast, even with a thousand items.
 

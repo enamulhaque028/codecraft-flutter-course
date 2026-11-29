@@ -1,6 +1,6 @@
 # 1.5 · Loops: for, while, break & continue
 
-**Section 1** · ⏱️ 5:30
+**Section 1** · ⏱️ 5:30 · [▶ Watch on YouTube](https://youtu.be/kpjYkdS90Zc)
 
 Today: for loops. Repeating work, without repeating code.
 

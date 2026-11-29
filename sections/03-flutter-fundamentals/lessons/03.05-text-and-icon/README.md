@@ -1,6 +1,6 @@
 # 3.5 · Text & Icon
 
-**Section 3** · ⏱️ 6:11
+**Section 3** · ⏱️ 6:11 · ▶ video coming soon
 
 ## Code
 

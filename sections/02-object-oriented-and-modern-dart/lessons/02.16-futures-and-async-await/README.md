@@ -1,6 +1,6 @@
 # 2.16 · Futures & async/await
 
-**Section 2** · ⏱️ 7:05
+**Section 2** · ⏱️ 7:05 · ▶ video coming soon
 
 Today: Futures, and async and await. How Dart handles work that takes time, without freezing your app.
 

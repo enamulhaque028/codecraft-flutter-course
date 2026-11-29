@@ -1,6 +1,6 @@
 # 1.6 · Collections: lists, maps & sets
 
-**Section 1** · ⏱️ 5:51
+**Section 1** · ⏱️ 5:51 · [▶ Watch on YouTube](https://youtu.be/gBMIs7gxcMQ)
 
 Today: lists. Dart's way to keep many values together, in order.
 

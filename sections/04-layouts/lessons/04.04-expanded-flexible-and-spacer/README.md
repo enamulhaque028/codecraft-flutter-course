@@ -1,6 +1,6 @@
 # 4.4 · Expanded, Flexible & Spacer
 
-**Section 4** · ⏱️ 6:45
+**Section 4** · ⏱️ 6:45 · ▶ video coming soon
 
 In this lesson we meet three helpers for rows and columns: expanded, flexible, and spacer. They all answer one question: who gets the space that's left over?
 

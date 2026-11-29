@@ -10,6 +10,12 @@ Lesson code · quizzes · exercises · finished apps
 
 ---
 
+<div align="center">
+
+[![YouTube playlist](https://img.shields.io/badge/▶_Watch_the_course-YouTube-red?logo=youtube)](https://www.youtube.com/playlist?list=PLIWyQMqAVy6Q)
+
+</div>
+
 ## 👋 Welcome
 
 This repository has **everything you need while watching the course, except the videos**:
@@ -51,7 +57,7 @@ This repository has **everything you need while watching the course, except the 
 ## 🧭 How to use this repo
 
 1. **Set up once**: install Flutter and VS Code ([SETUP.md](SETUP.md)).
-2. **Watch a lesson**, then open its folder in `sections/…/lessons/`.
+2. **Watch a lesson** on the [YouTube playlist](https://www.youtube.com/playlist?list=PLIWyQMqAVy6Q), then open its folder in `sections/…/lessons/`.
 3. **Type along**: copy `start/` into your project's `lib/`, and build it with the video.
 4. **Check yourself**: compare with `end/`, then do the ⏸️ try-it tasks and the section's `quiz.md`.
 

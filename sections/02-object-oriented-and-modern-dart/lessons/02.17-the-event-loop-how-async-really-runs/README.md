@@ -1,6 +1,6 @@
 # 2.17 · The event loop: how async really runs
 
-**Section 2** · ⏱️ 6:10
+**Section 2** · ⏱️ 6:10 · ▶ video coming soon
 
 Today: the event loop. The simple machine behind every Future, every await, and every smooth Flutter app.
 

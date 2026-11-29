@@ -1,6 +1,6 @@
 # 2.12 · Sealed classes
 
-**Section 2** · ⏱️ 7:43
+**Section 2** · ⏱️ 7:43 · [▶ Watch on YouTube](https://youtu.be/3QuH92ambME)
 
 Today: sealed classes. A closed family of types, where Dart knows every member, and checks that you handle them all.
 

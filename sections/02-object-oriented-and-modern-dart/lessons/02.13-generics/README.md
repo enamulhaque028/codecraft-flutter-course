@@ -1,6 +1,6 @@
 # 2.13 · Generics
 
-**Section 2** · ⏱️ 6:51
+**Section 2** · ⏱️ 6:51 · ▶ video coming soon
 
 Today: generics. Code that works with any type, while Dart still checks every type for you.
 

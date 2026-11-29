@@ -1,6 +1,6 @@
 # 3.13 · Dice Roller, part 1: layout & assets
 
-**Section 3** · ⏱️ 6:12
+**Section 3** · ⏱️ 6:12 · ▶ video coming soon
 
 ## Code
 

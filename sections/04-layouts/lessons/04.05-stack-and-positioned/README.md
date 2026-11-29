@@ -1,6 +1,6 @@
 # 4.5 · Stack & Positioned
 
-**Section 4** · ⏱️ 6:32
+**Section 4** · ⏱️ 6:32 · ▶ video coming soon
 
 Rows go across. Columns go down. But real apps also put things on top of each other: a badge on a photo, a caption over an image, a play button on a video. For that, we use stack.
 

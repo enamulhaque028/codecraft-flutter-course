@@ -1,6 +1,6 @@
 # 3.11 · StatefulWidget & setState
 
-**Section 3** · ⏱️ 6:33
+**Section 3** · ⏱️ 6:33 · ▶ video coming soon
 
 ## Code
 

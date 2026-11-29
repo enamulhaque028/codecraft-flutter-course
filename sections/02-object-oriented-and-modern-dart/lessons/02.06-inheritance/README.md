@@ -1,6 +1,6 @@
 # 2.6 · Inheritance
 
-**Section 2** · ⏱️ 5:38
+**Section 2** · ⏱️ 5:38 · [▶ Watch on YouTube](https://youtu.be/QBo8b0-F1No)
 
 Today: inheritance. Write the shared code once, in a parent class, and let other classes build on top of it.
 

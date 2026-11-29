@@ -1,6 +1,6 @@
 # 0.7 · Reading errors & finding answers
 
-**Section 0** · ⏱️ 3:22
+**Section 0** · ⏱️ 3:22 · [▶ Watch on YouTube](https://youtu.be/Pugt2VIB_uU)
 
 In this lesson we'll make three real mistakes, on purpose, and learn to read exactly what Flutter is telling us.
 

@@ -1,6 +1,6 @@
 # 4.2 · Row & Column
 
-**Section 4** · ⏱️ 7:34
+**Section 4** · ⏱️ 7:34 · ▶ video coming soon
 
 In this lesson we'll build the top of a recipe screen, one line at a time. A title, some text, and a row of little stats, like the rating and the cooking time.
 

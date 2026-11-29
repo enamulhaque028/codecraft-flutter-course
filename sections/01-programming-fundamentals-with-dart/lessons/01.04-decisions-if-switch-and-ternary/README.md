@@ -1,6 +1,6 @@
 # 1.4 · Decisions: if, switch & ternary
 
-**Section 1** · ⏱️ 5:53
+**Section 1** · ⏱️ 5:53 · [▶ Watch on YouTube](https://youtu.be/L60DaYrrdRc)
 
 Today: if, else if, and else. How programs choose what to do next.
 

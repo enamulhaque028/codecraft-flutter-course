@@ -1,6 +1,6 @@
 # 0.2 · What are Flutter and Dart?
 
-**Section 0** · ⏱️ 3:34
+**Section 0** · ⏱️ 3:34 · [▶ Watch on YouTube](https://youtu.be/UN99RxHmvmE)
 
 In this lesson I'll show you what Flutter and Dart really are, how they work together, and why so many teams trust them.
 

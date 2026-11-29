@@ -1,6 +1,6 @@
 # 4.3 · Alignment on both axes
 
-**Section 4** · ⏱️ 6:24
+**Section 4** · ⏱️ 6:24 · ▶ video coming soon
 
 Last time, our recipe ended up in the corner, and the texts jumped around. Today, we take control. We'll learn the two directions every row and column has, and how to line things up along each one.
 

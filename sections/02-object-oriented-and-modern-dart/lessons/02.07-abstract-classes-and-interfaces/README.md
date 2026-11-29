@@ -1,6 +1,6 @@
 # 2.7 · Abstract classes & interfaces
 
-**Section 2** · ⏱️ 6:26
+**Section 2** · ⏱️ 6:26 · [▶ Watch on YouTube](https://youtu.be/LKRh10IvTHo)
 
 Today: abstract classes and interfaces. How to describe what a family of classes must be able to do, without saying how.
 

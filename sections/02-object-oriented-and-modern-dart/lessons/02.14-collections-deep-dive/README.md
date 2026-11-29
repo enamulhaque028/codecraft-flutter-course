@@ -1,6 +1,6 @@
 # 2.14 · Collections deep dive
 
-**Section 2** · ⏱️ 5:40
+**Section 2** · ⏱️ 5:40 · ▶ video coming soon
 
 Today: a deep dive into collections. The list, map, and set tools that professional Dart developers reach for every day.
 

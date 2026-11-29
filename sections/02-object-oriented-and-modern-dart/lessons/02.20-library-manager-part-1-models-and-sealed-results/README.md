@@ -1,6 +1,6 @@
 # 2.20 · Library Manager, part 1: models & sealed results
 
-**Section 2** · ⏱️ 9:49
+**Section 2** · ⏱️ 9:49 · ▶ video coming soon
 
 Today, we build a real project from an empty file: a Library Manager. In this part, the models, and every borrowing outcome, typed and safe.
 

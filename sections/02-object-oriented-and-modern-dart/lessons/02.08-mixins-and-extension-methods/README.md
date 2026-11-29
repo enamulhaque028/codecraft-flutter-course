@@ -1,6 +1,6 @@
 # 2.8 · Mixins & extension methods
 
-**Section 2** · ⏱️ 6:08
+**Section 2** · ⏱️ 6:08 · [▶ Watch on YouTube](https://youtu.be/OoXP8hj_Kso)
 
 Today, two tools that solve this kind of problem. Mixins, to share abilities across classes. And extension methods, to add abilities to classes you don't even own.
 

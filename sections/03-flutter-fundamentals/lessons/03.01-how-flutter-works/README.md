@@ -1,6 +1,6 @@
 # 3.1 · How Flutter works
 
-**Section 3** · ⏱️ 6:14
+**Section 3** · ⏱️ 6:14 · ▶ video coming soon
 
 Welcome to Section Three. This is where we start building real apps. But first, I want you to see what happens between your code, and the pixels on the screen.
 

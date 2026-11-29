@@ -1,6 +1,6 @@
 # 4.8 · GridView
 
-**Section 4** · ⏱️ 5:54
+**Section 4** · ⏱️ 5:54 · ▶ video coming soon
 
 Lists go in one direction. But photo galleries, product pages, and app launchers put items in rows and columns at the same time. That's a grid.
 

@@ -1,6 +1,6 @@
 # 2.10 · Records
 
-**Section 2** · ⏱️ 5:29
+**Section 2** · ⏱️ 5:29 · [▶ Watch on YouTube](https://youtu.be/EyhUSHUC2RU)
 
 Today: records. A tiny, built-in way to bundle a few values together, with their types, and without writing a class.
 

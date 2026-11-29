@@ -1,6 +1,6 @@
 # 3.2 · Creating a project & the folder tour
 
-**Section 3** · ⏱️ 6:57
+**Section 3** · ⏱️ 6:57 · ▶ video coming soon
 
 ## Code
 

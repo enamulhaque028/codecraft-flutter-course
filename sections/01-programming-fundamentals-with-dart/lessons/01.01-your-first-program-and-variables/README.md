@@ -1,6 +1,6 @@
 # 1.1 · Your first program & variables
 
-**Section 1** · ⏱️ 5:58
+**Section 1** · ⏱️ 5:58 · [▶ Watch on YouTube](https://youtu.be/ceNYUUL68Bw)
 
 Welcome to Section One. From here on, we write real code. And today, you won't need to install a single thing.
 

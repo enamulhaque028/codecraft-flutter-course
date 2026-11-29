@@ -1,6 +1,6 @@
 # 2.19 · Packages, imports & libraries
 
-**Section 2** · ⏱️ 6:40
+**Section 2** · ⏱️ 6:40 · ▶ video coming soon
 
 Today: packages, imports, and libraries. How to use code from the Dart team, from other developers, and from your own files.
 

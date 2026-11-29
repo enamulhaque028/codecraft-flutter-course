@@ -1,6 +1,6 @@
 # 2.3 · Named & const constructors, initializer lists
 
-**Section 2** · ⏱️ 6:23
+**Section 2** · ⏱️ 6:23 · [▶ Watch on YouTube](https://youtu.be/9UhDh6XU9Fs)
 
 Today: named constructors, const constructors, and initializer lists. Many ways to build one class, cleanly.
 

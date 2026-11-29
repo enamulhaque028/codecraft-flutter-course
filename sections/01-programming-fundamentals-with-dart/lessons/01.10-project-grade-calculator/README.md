@@ -1,6 +1,6 @@
 # 1.10 · Project: Grade Calculator
 
-**Section 1** · ⏱️ 5:46
+**Section 1** · ⏱️ 5:46 · [▶ Watch on YouTube](https://youtu.be/XYyH5XXatlE)
 
 Practice project time. In this lesson we build a real grade calculator, from an empty file. First: the data, and the functions that do the maths.
 

@@ -1,6 +1,6 @@
 # 1.7 · Functions & parameters
 
-**Section 1** · ⏱️ 5:46
+**Section 1** · ⏱️ 5:46 · [▶ Watch on YouTube](https://youtu.be/XDh8d6H3Tow)
 
 Today: functions. Writing code once, giving it a name, and using it again and again.
 

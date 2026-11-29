@@ -1,6 +1,6 @@
 # 1.8 · Scope, arrows & functions as values
 
-**Section 1** · ⏱️ 5:48
+**Section 1** · ⏱️ 5:48 · [▶ Watch on YouTube](https://youtu.be/JS1IuYoyeXM)
 
 Today: scope, which decides where each variable can be seen. And arrow functions, a short way to write tiny functions.
 

@@ -1,6 +1,6 @@
 # 2.21 · Library Manager, part 2: async loading & menu
 
-**Section 2** · ⏱️ 7:42
+**Section 2** · ⏱️ 7:42 · ▶ video coming soon
 
 Part two. Our library becomes a real program: it loads its catalogue from a server, reports events as they happen, and responds to commands.
 

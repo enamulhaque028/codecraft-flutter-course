@@ -1,6 +1,6 @@
 # 1.9 · Null safety
 
-**Section 1** · ⏱️ 5:43
+**Section 1** · ⏱️ 5:43 · [▶ Watch on YouTube](https://youtu.be/2ODfbW4_-XU)
 
 Today, part one of null safety: what null is, and how Dart makes sure it never surprises you.
 

@@ -1,6 +1,6 @@
 # 4.12 · Profile Card UI, part 2: details & polish
 
-**Section 4** · ⏱️ 7:58
+**Section 4** · ⏱️ 7:58 · ▶ video coming soon
 
 Part two. We'll add the last three boxes, fix the overflow they cause, clean up our copied code, and polish the screen until it's ready for real users.
 

@@ -1,6 +1,6 @@
 # 4.6 · Spacing & alignment helpers
 
-**Section 4** · ⏱️ 6:38
+**Section 4** · ⏱️ 6:38 · ▶ video coming soon
 
 Real screens are full of small decisions: a bit more space here, this button on the right, that image a little shorter. Flutter has a small helper widget for each of them. Today, we'll use them to polish a product card.
 

@@ -1,6 +1,6 @@
 # 3.6 · Assets: images & fonts
 
-**Section 3** · ⏱️ 8:09
+**Section 3** · ⏱️ 8:09 · ▶ video coming soon
 
 ## Code
 

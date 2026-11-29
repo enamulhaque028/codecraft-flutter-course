@@ -1,6 +1,6 @@
 # 2.15 · Exceptions & error handling
 
-**Section 2** · ⏱️ 7:28
+**Section 2** · ⏱️ 7:28 · ▶ video coming soon
 
 Today: exceptions. How to expect problems, catch them, and keep your app running, instead of crashing.
 

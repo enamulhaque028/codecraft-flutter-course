@@ -1,6 +1,6 @@
 # 3.12 · The widget lifecycle
 
-**Section 3** · ⏱️ 6:15
+**Section 3** · ⏱️ 6:15 · ▶ video coming soon
 
 ## Code
 

@@ -1,6 +1,6 @@
 # 0.6 · Your first app & hot reload
 
-**Section 0** · ⏱️ 4:47
+**Section 0** · ⏱️ 4:47 · [▶ Watch on YouTube](https://youtu.be/O-HUz50BqR8)
 
 This is a big one: your first Flutter app. And the feature that makes Flutter so much fun to work with: hot reload.
 

@@ -1,6 +1,6 @@
 # 4.10 · Material building blocks: Card, ListTile, Chip
 
-**Section 4** · ⏱️ 6:11
+**Section 4** · ⏱️ 6:11 · ▶ video coming soon
 
 So far, we've built everything from rows, columns, and containers. That's great for learning. But Material gives us ready made pieces that already follow good design: list tile, card, and chip.
 

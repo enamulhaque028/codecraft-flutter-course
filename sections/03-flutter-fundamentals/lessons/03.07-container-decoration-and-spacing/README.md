@@ -1,6 +1,6 @@
 # 3.7 · Container, decoration & spacing
 
-**Section 3** · ⏱️ 6:56
+**Section 3** · ⏱️ 6:56 · ▶ video coming soon
 
 ## Code
 

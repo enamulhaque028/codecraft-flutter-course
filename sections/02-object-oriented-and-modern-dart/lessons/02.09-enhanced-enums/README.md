@@ -1,6 +1,6 @@
 # 2.9 · Enhanced enums
 
-**Section 2** · ⏱️ 5:37
+**Section 2** · ⏱️ 5:37 · [▶ Watch on YouTube](https://youtu.be/2vwmYAxluYg)
 
 Today: enums. A fixed set of named values, that Dart checks for you. And in Dart, enums can carry data and methods too.
 

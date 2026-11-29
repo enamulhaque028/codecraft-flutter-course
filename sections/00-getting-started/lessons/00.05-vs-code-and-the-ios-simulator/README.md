@@ -1,6 +1,6 @@
 # 0.5 · VS Code & the iOS Simulator
 
-**Section 0** · ⏱️ 4:35
+**Section 0** · ⏱️ 4:35 · [▶ Watch on YouTube](https://youtu.be/gFkzLNUdxFo)
 
 Today: VS Code, with the Flutter extension, and the iPhone simulator. Where things are, and the tricks I use every day.
 

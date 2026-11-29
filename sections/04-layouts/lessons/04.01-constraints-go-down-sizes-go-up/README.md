@@ -1,6 +1,6 @@
 # 4.1 · Constraints go down, sizes go up
 
-**Section 4** · ⏱️ 6:51
+**Section 4** · ⏱️ 6:51 · ▶ video coming soon
 
 Welcome to Section Four, layouts. Every layout question you'll ever have comes back to one rule. And I promise, once it clicks, Flutter layouts stop being a mystery.
 

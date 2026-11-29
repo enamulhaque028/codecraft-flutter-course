@@ -1,6 +1,6 @@
 # 2.4 · Encapsulation: private members, getters & setters
 
-**Section 2** · ⏱️ 5:44
+**Section 2** · ⏱️ 5:44 · [▶ Watch on YouTube](https://youtu.be/7EbozxqL7hQ)
 
 Today: encapsulation. Hiding an object's data, and only allowing changes through methods you control.
 

@@ -1,6 +1,6 @@
 # 3.14 · Dice Roller, part 2: rolling with state
 
-**Section 3** · ⏱️ 6:30
+**Section 3** · ⏱️ 6:30 · ▶ video coming soon
 
 ## Code
 

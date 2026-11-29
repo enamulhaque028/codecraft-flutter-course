@@ -1,6 +1,6 @@
 # 2.2 · Constructors
 
-**Section 2** · ⏱️ 6:12
+**Section 2** · ⏱️ 6:12 · [▶ Watch on YouTube](https://youtu.be/FxMWUqR-R5c)
 
 Today: constructors. A way to make sure every object is born complete, with real data, from its very first line.
 

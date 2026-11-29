@@ -1,6 +1,6 @@
 # 3.4 · Scaffold, AppBar & Center
 
-**Section 3** · ⏱️ 6:46
+**Section 3** · ⏱️ 6:46 · ▶ video coming soon
 
 ## Code
 

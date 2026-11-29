@@ -1,6 +1,6 @@
 # 2.18 · Streams
 
-**Section 2** · ⏱️ 7:12
+**Section 2** · ⏱️ 7:12 · ▶ video coming soon
 
 Today: streams. How to receive, create, transform, and share values that keep arriving.
 

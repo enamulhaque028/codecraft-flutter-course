@@ -1,6 +1,6 @@
 # 3.10 · Buttons & taps
 
-**Section 3** · ⏱️ 6:07
+**Section 3** · ⏱️ 6:07 · ▶ video coming soon
 
 ## Code
 

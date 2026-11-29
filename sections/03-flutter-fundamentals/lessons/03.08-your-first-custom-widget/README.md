@@ -1,6 +1,6 @@
 # 3.8 · Your first custom widget
 
-**Section 3** · ⏱️ 6:20
+**Section 3** · ⏱️ 6:20 · ▶ video coming soon
 
 ## Code
 

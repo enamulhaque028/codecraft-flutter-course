@@ -1,6 +1,6 @@
 # 3.9 · Widget parameters & const
 
-**Section 3** · ⏱️ 6:17
+**Section 3** · ⏱️ 6:17 · ▶ video coming soon
 
 ## Code
 

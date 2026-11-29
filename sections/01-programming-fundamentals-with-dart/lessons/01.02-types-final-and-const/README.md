@@ -1,6 +1,6 @@
 # 1.2 · Types, final & const
 
-**Section 1** · ⏱️ 6:32
+**Section 1** · ⏱️ 6:32 · [▶ Watch on YouTube](https://youtu.be/ZsZ1X_gDPYQ)
 
 Every value in Dart has a type. Numbers, text, and true or false. Let's meet them, and see why Dart cares so much.
 

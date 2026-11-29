@@ -1,6 +1,6 @@
 # 2.5 · Static members & factory constructors
 
-**Section 2** · ⏱️ 5:43
+**Section 2** · ⏱️ 5:43 · [▶ Watch on YouTube](https://youtu.be/v-31XJ3t2UM)
 
 Today: static members, which belong to the class itself, and factory constructors, which decide what object you get back.
 

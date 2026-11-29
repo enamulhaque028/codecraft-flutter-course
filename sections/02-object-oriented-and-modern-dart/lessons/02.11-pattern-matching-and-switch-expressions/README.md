@@ -1,6 +1,6 @@
 # 2.11 · Pattern matching & switch expressions
 
-**Section 2** · ⏱️ 8:44
+**Section 2** · ⏱️ 8:44 · [▶ Watch on YouTube](https://youtu.be/OkqPgCI_FNk)
 
 Today: pattern matching. Describe the shape of the data you expect, and let Dart check it, and unpack it, in one step.
 

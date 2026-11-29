@@ -1,6 +1,6 @@
 # 0.3 · How programs work (no code yet)
 
-**Section 0** · ⏱️ 3:23
+**Section 0** · ⏱️ 3:23 · [▶ Watch on YouTube](https://youtu.be/qazL86jwbS8)
 
 In this lesson you'll find out what a program really is. And we'll do it with something you already know how to make: a cup of tea.
 

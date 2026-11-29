@@ -1,6 +1,6 @@
 # Section 5 · Project: Quiz App
 
-**7 lessons · 0 h 34 m** · 🛠️ Built along the way: **Quiz App**
+**8 lessons · 0 h 39 m** · 🛠️ Built along the way: **Quiz App**
 
 | # | Lesson | Length | Code | Quiz | Video |
 |---|---|---|---|---|---|
@@ -11,10 +11,11 @@
 | 5.5 | [A reusable answer button: from copy-paste to a component](lessons/05.05-a-reusable-answer-button/) | 6:08 | start · end | 1 | ▶ soon |
 | 5.6 | [Lifting state up](lessons/05.06-lifting-state-up/) | 4:46 | start · end | 1 | ▶ soon |
 | 5.7 | [Switching screens with conditional rendering](lessons/05.07-switching-screens-with-conditional-rendering/) | 4:17 | start · end | 1 | ▶ soon |
+| 5.8 | [Showing real question data](lessons/05.08-showing-real-question-data/) | 4:44 | start · end | 1 | ▶ soon |
 
 ## In this folder
 
 - 📚 [**lessons/**](lessons/) — one folder per lesson: summary, code, and the try-it tasks.
-- 🧠 [**quiz.md**](quiz.md) — all 7 quiz questions from the videos, with answers.
+- 🧠 [**quiz.md**](quiz.md) — all 8 quiz questions from the videos, with answers.
 
 [← All sections](../../README.md)

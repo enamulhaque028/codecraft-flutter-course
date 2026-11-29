@@ -104,3 +104,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) A typo becomes a compile error** — fixed list of values + exhaustive switch
 
 </details>
+
+## 5.8 Showing real question data
+
+**8. Why did `question.answers.map(...)` fail inside `children: [ ]`?**
+
+- A) map needs an index
+- B) map returns one Iterable, not separate widgets
+- C) AnswerButton isn't a Widget
+- D) children can't hold buttons
+
+<details><summary>Show the answer</summary>
+
+**B) map returns one Iterable, not separate widgets** — spread it: ...list.map(…) — or use a for loop
+
+</details>

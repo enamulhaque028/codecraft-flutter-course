@@ -29,3 +29,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) Always the first answer** — answers[0] is always right — we shuffle before showing
 
 </details>
+
+## 5.3 The start screen
+
+**3. You wrap a Text in a Column, inside a Center, and the text jumps to the top. Why?**
+
+- A) Center is broken
+- B) The Column takes all the height
+- C) Text can't be centred
+- D) You forgot a SizedBox
+
+<details><summary>Show the answer</summary>
+
+**B) The Column takes all the height** — a Column is greedy → mainAxisSize: .min
+
+</details>

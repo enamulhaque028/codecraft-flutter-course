@@ -89,3 +89,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) Methods can't be used while fields are being set up** — use initState (or late) to reach methods after the object exists
 
 </details>
+
+## 5.7 Switching screens with conditional rendering
+
+**7. Why is an enum safer than a string for the active screen?**
+
+- A) Enums are faster
+- B) A typo becomes a compile error
+- C) Strings can't be compared
+- D) Enums use less memory
+
+<details><summary>Show the answer</summary>
+
+**B) A typo becomes a compile error** — fixed list of values + exhaustive switch
+
+</details>

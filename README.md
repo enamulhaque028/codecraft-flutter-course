@@ -34,7 +34,7 @@ This repository has **everything you need while watching the course, except the 
 | 2 | [Object-Oriented & Modern Dart](sections/02-object-oriented-and-modern-dart/) | 21 | 2 h 21 m | ✅ available |
 | 3 | [Flutter Fundamentals](sections/03-flutter-fundamentals/) | 14 | 1 h 32 m | ✅ available |
 | 4 | [Layouts](sections/04-layouts/) | 12 | 1 h 18 m | ✅ available |
-| 5 | Project: Quiz App | 15 | ~2 h 24 m | 🚧 coming soon |
+| 5 | [Project: Quiz App](sections/05-project-quiz-app/) | 1 | 0 h 02 m | 🎬 in progress (1/15) |
 | 6 | Debugging & Developer Tools | 7 | ~1 h 01 m | 🚧 coming soon |
 | 7 | User Input, Lists & Forms (Project: Expense Tracker) | 20 | ~3 h 07 m | 🚧 coming soon |
 | 8 | Theming, Responsive & Adaptive UI | 12 | ~1 h 51 m | 🚧 coming soon |
@@ -52,7 +52,7 @@ This repository has **everything you need while watching the course, except the 
 | 20 | Capstone: "Habitly", a production habit tracker | 16 | ~3 h 27 m | 🚧 coming soon |
 | 21 | Career & Next Steps | 3 | ~0 h 27 m | 🚧 coming soon |
 
-**5 sections available · 64 lessons · 6 h 41 m of video so far.** New sections are added as they're released.
+**6 sections available · 65 lessons · 6 h 43 m of video so far.** New sections are added as they're released.
 
 ## 🧭 How to use this repo
 

@@ -1,0 +1,13 @@
+.DS_Store
+.dart_tool/
+build/
+.idea/
+*.iml
+.flutter-plugins*
+pubspec.lock
+ios/
+android/
+web/
+macos/
+linux/
+windows/

@@ -1,0 +1,144 @@
+enum Genre {
+  fiction('📕', 'Fiction'),
+  science('🔭', 'Science'),
+  history('🏛️', 'History');
+
+  const Genre(this.icon, this.label);
+
+  final String icon;
+  final String label;
+}
+
+class Book {
+  final String title;
+  final String author;
+  final int year;
+  final Genre genre;
+  String? borrowedBy;
+
+  Book({required this.title, required this.author, required this.year, required this.genre});
+
+  factory Book.fromMap(Map<String, Object?> map) {
+    if (map case {'title': String title, 'author': String author, 'year': int year, 'genre': String genre}) {
+      return Book(title: title, author: author, year: year, genre: Genre.values.byName(genre));
+    }
+    throw FormatException('Skipped a bad record: ${map['title']}');
+  }
+
+  bool get isAvailable => borrowedBy == null;
+
+  @override
+  String toString() => '${genre.icon} $title ($year)${isAvailable ? '' : ' · out'}';
+}
+
+class Member {
+  final String name;
+  final int maxLoans;
+  final _loans = <Book>[];
+
+  Member(this.name, {this.maxLoans = 2});
+
+  List<Book> get loans => List.unmodifiable(_loans);
+  bool get canBorrow => _loans.length < maxLoans;
+
+  void addLoan(Book book) => _loans.add(book);
+  void removeLoan(Book book) => _loans.remove(book);
+}
+
+sealed class LoanResult {}
+
+class Borrowed extends LoanResult {
+  final Book book;
+  final Member member;
+  Borrowed(this.book, this.member);
+}
+
+class AlreadyOut extends LoanResult {
+  final Book book;
+  AlreadyOut(this.book);
+}
+
+class LimitReached extends LoanResult {
+  final Member member;
+  LimitReached(this.member);
+}
+
+class NotFound extends LoanResult {
+  final String title;
+  NotFound(this.title);
+}
+
+extension BookList on List<Book> {
+  String get titles => isEmpty ? '—' : map((b) => b.title).join(', ');
+}
+
+class Library {
+  final _books = <Book>[];
+  final _members = <String, Member>{};
+
+  void addBook(Book book) => _books.add(book);
+  void join(Member member) => _members[member.name] = member;
+  Member? member(String name) => _members[name];
+
+  List<Book> byGenre(Genre genre) => _books.where((b) => b.genre == genre).toList();
+
+  List<Book> search(String query) {
+    final q = query.toLowerCase();
+    return _books
+        .where((b) => b.title.toLowerCase().contains(q) || b.author.toLowerCase().contains(q))
+        .toList();
+  }
+
+  ({int total, int available, int out}) get stats {
+    final available = _books.where((b) => b.isAvailable).length;
+    return (total: _books.length, available: available, out: _books.length - available);
+  }
+
+  String get report => [
+        for (final genre in Genre.values)
+          '${genre.icon} ${genre.label.padRight(8)} ${byGenre(genre).titles}',
+      ].join('\n');
+
+  List<Book> loansOf(String name) => _members[name]?.loans ?? [];
+
+  List<Book> byYear() => [..._books]..sort((a, b) => a.year.compareTo(b.year));
+
+  LoanResult borrow(Member member, String title) {
+    if (title.trim().isEmpty) return NotFound(title);
+    final matches = search(title);
+    if (matches.isEmpty) return NotFound(title);
+    final book = matches.first;
+    if (!book.isAvailable) return AlreadyOut(book);
+    if (!member.canBorrow) return LimitReached(member);
+    book.borrowedBy = member.name;
+    member.addLoan(book);
+    return Borrowed(book, member);
+  }
+}
+
+String message(LoanResult result) => switch (result) {
+      Borrowed(:final book, :final member) => '✅ Enjoy ${book.title}, ${member.name}!',
+      AlreadyOut(:final book) => '⏳ ${book.title} is out with ${book.borrowedBy}',
+      LimitReached(:final member) => '🚫 ${member.name} can only borrow ${member.maxLoans}',
+      NotFound(:final title) => '❓ No book matching "$title"',
+    };
+
+void main() {
+  final mia = Member('Mia');
+  final omar = Member('Omar', maxLoans: 1);
+  final library = Library()
+    ..join(mia)
+    ..join(omar)
+    ..addBook(Book(title: 'Dune', author: 'Frank Herbert', year: 1965, genre: Genre.fiction))
+    ..addBook(Book(title: 'Cosmos', author: 'Carl Sagan', year: 1980, genre: Genre.science))
+    ..addBook(Book(title: 'SPQR', author: 'Mary Beard', year: 2015, genre: Genre.history))
+    ..addBook(Book(title: 'Foundation', author: 'Isaac Asimov', year: 1951, genre: Genre.fiction));
+
+  final requests = [(mia, 'dune'), (omar, 'Dune'), (omar, 'sagan'), (omar, 'SPQR'), (mia, 'Twilight')];
+  for (final (member, title) in requests) {
+    print(message(library.borrow(member, title)));
+  }
+  print(library.stats);
+  print('Mia has: ${library.loansOf('Mia')}');
+  print(library.byYear());
+}

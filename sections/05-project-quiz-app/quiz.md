@@ -59,3 +59,18 @@ Every question from the videos. Answer first, then open the box to check.
 **C) Taps and the ripple effect** — Material = surface · InkWell = tap + ripple
 
 </details>
+
+## 5.5 A reusable answer button: from copy-paste to a component
+
+**5. Which of these should be a parameter of AnswerButton?**
+
+- A) The corner radius
+- B) The answer text
+- C) The background colour
+- D) The padding
+
+<details><summary>Show the answer</summary>
+
+**B) The answer text** — parameter = what changes from copy to copy
+
+</details>

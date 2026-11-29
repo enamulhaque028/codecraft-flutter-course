@@ -44,3 +44,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) The Column takes all the height** — a Column is greedy → mainAxisSize: .min
 
 </details>
+
+## 5.4 Questions screen layout
+
+**4. Our answer tile uses Material + InkWell. What does InkWell add?**
+
+- A) The rounded corners
+- B) The colour
+- C) Taps and the ripple effect
+- D) The padding
+
+<details><summary>Show the answer</summary>
+
+**C) Taps and the ripple effect** — Material = surface · InkWell = tap + ripple
+
+</details>

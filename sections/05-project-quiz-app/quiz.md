@@ -74,3 +74,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) The answer text** — parameter = what changes from copy to copy
 
 </details>
+
+## 5.6 Lifting state up
+
+**6. Why did `Widget activeScreen = StartScreen(switchScreen);` fail?**
+
+- A) StartScreen isn't imported
+- B) Methods can't be used while fields are being set up
+- C) switchScreen is private
+- D) Widgets can't be stored in variables
+
+<details><summary>Show the answer</summary>
+
+**B) Methods can't be used while fields are being set up** — use initState (or late) to reach methods after the object exists
+
+</details>

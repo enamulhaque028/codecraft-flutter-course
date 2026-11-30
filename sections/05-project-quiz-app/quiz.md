@@ -119,3 +119,31 @@ Every question from the videos. Answer first, then open the box to check.
 **B) map returns one Iterable, not separate widgets** — spread it: ...list.map(…) — or use a for loop
 
 </details>
+
+## 5.9 Shuffling answers (copy, don't mutate)
+
+**9. Our quiz stores the right answer first. On screen, it's always A. What's the simplest fix?**
+
+- A) Tell users to read carefully
+- B) Shuffle the answers before showing them
+- C) Store the answers backwards
+- D) Hide the letters
+
+<details><summary>Show the answer</summary>
+
+**B) Shuffle the answers before showing them** — shuffle — but carefully
+
+</details>
+
+**10. Why did `question.answers.shuffle()` crash?**
+
+- A) shuffle needs a seed
+- B) The list is const, so it can't be changed
+- C) Strings can't be shuffled
+- D) There are only four answers
+
+<details><summary>Show the answer</summary>
+
+**B) The list is const, so it can't be changed** — const lists are unmodifiable → shuffle a copy
+
+</details>

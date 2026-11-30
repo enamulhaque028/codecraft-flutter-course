@@ -222,3 +222,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) answers.clear();** — final: same list forever — but its contents can change
 
 </details>
+
+## 5.15 Practice: a countdown timer per question
+
+**16. A screen starts a Timer.periodic in initState. Where must it be cancelled?**
+
+- A) In build
+- B) In dispose
+- C) In setState
+- D) It cancels itself
+
+<details><summary>Show the answer</summary>
+
+**B) In dispose** — start in initState → stop in dispose
+
+</details>

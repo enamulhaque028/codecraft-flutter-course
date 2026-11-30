@@ -34,7 +34,7 @@ This repository has **everything you need while watching the course, except the 
 | 2 | [Object-Oriented & Modern Dart](sections/02-object-oriented-and-modern-dart/) | 21 | 2 h 21 m | ✅ available |
 | 3 | [Flutter Fundamentals](sections/03-flutter-fundamentals/) | 14 | 1 h 32 m | ✅ available |
 | 4 | [Layouts](sections/04-layouts/) | 12 | 1 h 18 m | ✅ available |
-| 5 | [Project: Quiz App](sections/05-project-quiz-app/) | 14 | 1 h 16 m | 🎬 in progress (14/15) |
+| 5 | [Project: Quiz App](sections/05-project-quiz-app/) | 15 | 1 h 22 m | ✅ available |
 | 6 | Debugging & Developer Tools | 7 | ~1 h 01 m | 🚧 coming soon |
 | 7 | User Input, Lists & Forms (Project: Expense Tracker) | 20 | ~3 h 07 m | 🚧 coming soon |
 | 8 | Theming, Responsive & Adaptive UI | 12 | ~1 h 51 m | 🚧 coming soon |

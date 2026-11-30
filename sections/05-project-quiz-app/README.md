@@ -1,6 +1,6 @@
 # Section 5 · Project: Quiz App
 
-**10 lessons · 0 h 51 m** · 🛠️ Built along the way: **Quiz App**
+**11 lessons · 0 h 57 m** · 🛠️ Built along the way: **Quiz App**
 
 | # | Lesson | Length | Code | Quiz | Video |
 |---|---|---|---|---|---|
@@ -14,10 +14,11 @@
 | 5.8 | [Showing real question data](lessons/05.08-showing-real-question-data/) | 4:44 | start · end | 1 | ▶ soon |
 | 5.9 | [Shuffling answers (copy, don't mutate)](lessons/05.09-shuffling-answers-copy-dont-mutate/) | 5:49 | start · end | 2 | ▶ soon |
 | 5.10 | [Moving through questions](lessons/05.10-moving-through-questions/) | 6:19 | start · end | 1 | ▶ soon |
+| 5.11 | [Collecting the user's answers](lessons/05.11-collecting-the-users-answers/) | 5:51 | start · end | 1 | ▶ soon |
 
 ## In this folder
 
 - 📚 [**lessons/**](lessons/) — one folder per lesson: summary, code, and the try-it tasks.
-- 🧠 [**quiz.md**](quiz.md) — all 11 quiz questions from the videos, with answers.
+- 🧠 [**quiz.md**](quiz.md) — all 12 quiz questions from the videos, with answers.
 
 [← All sections](../../README.md)

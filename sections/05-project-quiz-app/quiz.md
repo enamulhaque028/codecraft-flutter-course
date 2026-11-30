@@ -162,3 +162,18 @@ Every question from the videos. Answer first, then open the box to check.
 **C) A RangeError** — valid indexes: 0 … length − 1
 
 </details>
+
+## 5.11 Collecting the user's answers
+
+**12. onTap wants `void Function()`. answerQuestion takes a String. How do you connect them?**
+
+- A) onTap: answerQuestion
+- B) onTap: answerQuestion(answer)
+- C) onTap: () => answerQuestion(answer)
+- D) onTap: answerQuestion.answer
+
+<details><summary>Show the answer</summary>
+
+**C) onTap: () => answerQuestion(answer)** — wrap it: a no-parameter function that calls yours
+
+</details>

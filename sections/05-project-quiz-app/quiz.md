@@ -177,3 +177,18 @@ Every question from the videos. Answer first, then open the box to check.
 **C) onTap: () => answerQuestion(answer)** — wrap it: a no-parameter function that calls yours
 
 </details>
+
+## 5.12 Results screen: building summary data
+
+**13. `data.where((item) => item.chosen == item.correct).length` — what does it give?**
+
+- A) The list of wrong answers
+- B) The number of right answers
+- C) The first right answer
+- D) true or false
+
+<details><summary>Show the answer</summary>
+
+**B) The number of right answers** — where = filter · length = count
+
+</details>

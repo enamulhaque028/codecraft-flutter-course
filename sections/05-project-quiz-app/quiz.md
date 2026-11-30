@@ -147,3 +147,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) The list is const, so it can't be changed** — const lists are unmodifiable → shuffle a copy
 
 </details>
+
+## 5.10 Moving through questions
+
+**11. A list has 6 items. currentIndex is 6. What happens on `questions[currentIndex]`?**
+
+- A) You get the last item
+- B) You get null
+- C) A RangeError
+- D) It wraps to the first item
+
+<details><summary>Show the answer</summary>
+
+**C) A RangeError** — valid indexes: 0 … length − 1
+
+</details>

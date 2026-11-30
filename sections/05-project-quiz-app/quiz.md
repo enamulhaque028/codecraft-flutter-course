@@ -207,3 +207,18 @@ Every question from the videos. Answer first, then open the box to check.
 **A) Wrap the ListView in Expanded** — Expanded gives the list a real height
 
 </details>
+
+## 5.14 Restart & polish
+
+**15. `final List<String> answers = [];` — how do you empty it?**
+
+- A) answers = [];
+- B) answers.clear();
+- C) answers = null;
+- D) You can't empty a final list
+
+<details><summary>Show the answer</summary>
+
+**B) answers.clear();** — final: same list forever — but its contents can change
+
+</details>

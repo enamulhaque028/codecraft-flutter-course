@@ -1,0 +1,57 @@
+import 'package:material_ui/material_ui.dart';
+
+import 'data/questions.dart';
+import 'questions_screen.dart';
+import 'results_screen.dart';
+import 'start_screen.dart';
+
+enum QuizScreen { start, questions, results }
+
+class Quiz extends StatefulWidget {
+  const Quiz({super.key});
+
+  @override
+  State<Quiz> createState() => _QuizState();
+}
+
+class _QuizState extends State<Quiz> {
+  var activeScreen = QuizScreen.start;
+  final List<String> selectedAnswers = [];
+
+  void switchScreen() {
+    setState(() {
+      activeScreen = QuizScreen.questions;
+    });
+  }
+
+  void chooseAnswer(String answer) {
+    selectedAnswers.add(answer);
+
+    if (selectedAnswers.length == questions.length) {
+      setState(() {
+        activeScreen = QuizScreen.results;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final screen = switch (activeScreen) {
+      QuizScreen.start => StartScreen(switchScreen),
+      QuizScreen.questions => QuestionsScreen(
+        onSelectAnswer: chooseAnswer,
+      ),
+      QuizScreen.results => ResultsScreen(
+        chosenAnswers: selectedAnswers,
+      ),
+    };
+
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        backgroundColor: const Color(0xFF1E1B4B),
+        body: screen,
+      ),
+    );
+  }
+}

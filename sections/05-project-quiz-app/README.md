@@ -1,6 +1,6 @@
 # Section 5 · Project: Quiz App
 
-**13 lessons · 1 h 10 m** · 🛠️ Built along the way: **Quiz App**
+**14 lessons · 1 h 16 m** · 🛠️ Built along the way: **Quiz App**
 
 | # | Lesson | Length | Code | Quiz | Video |
 |---|---|---|---|---|---|
@@ -17,10 +17,12 @@
 | 5.11 | [Collecting the user's answers](lessons/05.11-collecting-the-users-answers/) | 5:51 | start · end | 1 | ▶ soon |
 | 5.12 | [Results screen: building summary data](lessons/05.12-results-screen-building-summary-data/) | 6:02 | start · end | 1 | ▶ soon |
 | 5.13 | [Results screen: the summary list](lessons/05.13-results-screen-the-summary-list/) | 6:32 | start · end | 1 | ▶ soon |
+| 5.14 | [Restart & polish](lessons/05.14-restart-and-polish/) | 6:02 | start · end | 1 | ▶ soon |
 
 ## In this folder
 
 - 📚 [**lessons/**](lessons/) — one folder per lesson: summary, code, and the try-it tasks.
-- 🧠 [**quiz.md**](quiz.md) — all 14 quiz questions from the videos, with answers.
+- 🧠 [**quiz.md**](quiz.md) — all 15 quiz questions from the videos, with answers.
+- 🏁 [**final-app/**](final-app/) — the finished **Flutter Quiz**, ready to run.
 
 [← All sections](../../README.md)

@@ -1,0 +1,97 @@
+import 'package:material_ui/material_ui.dart';
+
+import 'data/questions.dart';
+import 'widgets/summary_item.dart';
+
+class ResultsScreen extends StatelessWidget {
+  const ResultsScreen({super.key, required this.chosenAnswers});
+
+  final List<String> chosenAnswers;
+
+  List<({String question, String correct, String chosen})>
+  get summary {
+    return [
+      for (final (i, answer) in chosenAnswers.indexed)
+        (
+          question: questions[i].text,
+          correct: questions[i].answers[0],
+          chosen: answer,
+        ),
+    ];
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final data = summary;
+    final score = data
+        .where((item) => item.chosen == item.correct)
+        .length;
+
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(24, 80, 24, 24),
+      child: Column(
+        children: [
+          Stack(
+            alignment: .center,
+            children: [
+              SizedBox(
+                width: 120,
+                height: 120,
+                child: CircularProgressIndicator(
+                  value: score / questions.length,
+                  strokeWidth: 10,
+                  color: Colors.amber,
+                  backgroundColor: Colors.white10,
+                ),
+              ),
+              Text(
+                '$score/${questions.length}',
+                style: const TextStyle(
+                  color: Colors.white,
+                  fontSize: 32,
+                  fontWeight: .bold,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 16),
+          Text(
+            'You got $score of ${questions.length} right!',
+            style: const TextStyle(
+              color: Colors.white,
+              fontSize: 22,
+            ),
+          ),
+          const SizedBox(height: 24),
+          const Align(
+            alignment: .centerLeft,
+            child: Text(
+              'Your answers',
+              style: TextStyle(
+                color: Colors.white70,
+                fontWeight: .bold,
+              ),
+            ),
+          ),
+          const SizedBox(height: 12),
+          Expanded(
+            child: ListView.separated(
+              itemCount: data.length,
+              separatorBuilder: (context, index) =>
+                  const SizedBox(height: 12),
+              itemBuilder: (context, index) {
+                final item = data[index];
+                return SummaryItem(
+                  number: index + 1,
+                  question: item.question,
+                  chosen: item.chosen,
+                  correct: item.correct,
+                );
+              },
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

@@ -192,3 +192,18 @@ Every question from the videos. Answer first, then open the box to check.
 **B) The number of right answers** — where = filter · length = count
 
 </details>
+
+## 5.13 Results screen: the summary list
+
+**14. A ListView sits directly in a Column and shows nothing: 'unbounded height'. The fix?**
+
+- A) Wrap the ListView in Expanded
+- B) Wrap the Column in a ListView
+- C) Add more items
+- D) Use a Row instead
+
+<details><summary>Show the answer</summary>
+
+**A) Wrap the ListView in Expanded** — Expanded gives the list a real height
+
+</details>

@@ -17,16 +17,16 @@ Every question from the videos. Answer first, then open the box to check.
 
 </details>
 
-**2. Center → Container(width: 1000). The phone is 402 wide. How wide is the box?**
+**2. Center → Container(width: 1000). The phone is 440 wide. How wide is the box?**
 
 - A) 1000
-- B) 402
+- B) 440
 - C) 100
 - D) 0
 
 <details><summary>Show the answer</summary>
 
-**B) 402** — The child asks for 1000; Center allows at most 402
+**B) 440** — The child asks for 1000; Center allows at most 440
 
 </details>
 

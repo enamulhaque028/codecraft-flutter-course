@@ -4,7 +4,7 @@
 
 | # | Lesson | Length | Code | Quiz | Video |
 |---|---|---|---|---|---|
-| 4.1 | [Constraints go down, sizes go up](lessons/04.01-constraints-go-down-sizes-go-up/) | 6:51 | start · end | 2 | ▶ soon |
+| 4.1 | [Constraints go down, sizes go up](lessons/04.01-constraints-go-down-sizes-go-up/) | 6:14 | start · end | 2 | ▶ soon |
 | 4.2 | [Row & Column](lessons/04.02-row-and-column/) | 7:34 | start · end | 2 | ▶ soon |
 | 4.3 | [Alignment on both axes](lessons/04.03-alignment-on-both-axes/) | 6:24 | start · end | 2 | ▶ soon |
 | 4.4 | [Expanded, Flexible & Spacer](lessons/04.04-expanded-flexible-and-spacer/) | 6:45 | start · end | 2 | ▶ soon |

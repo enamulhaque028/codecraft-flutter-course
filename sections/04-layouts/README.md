@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | 4.1 | [Constraints go down, sizes go up](lessons/04.01-constraints-go-down-sizes-go-up/) | 6:14 | start · end | 2 | ▶ soon |
 | 4.2 | [Row & Column](lessons/04.02-row-and-column/) | 7:34 | start · end | 2 | ▶ soon |
-| 4.3 | [Alignment on both axes](lessons/04.03-alignment-on-both-axes/) | 6:24 | start · end | 2 | ▶ soon |
+| 4.3 | [Alignment on both axes](lessons/04.03-alignment-on-both-axes/) | 6:12 | start · end | 2 | ▶ soon |
 | 4.4 | [Expanded, Flexible & Spacer](lessons/04.04-expanded-flexible-and-spacer/) | 6:45 | start · end | 2 | ▶ soon |
 | 4.5 | [Stack & Positioned](lessons/04.05-stack-and-positioned/) | 6:32 | start · end | 2 | ▶ soon |
 | 4.6 | [Spacing & alignment helpers](lessons/04.06-spacing-and-alignment-helpers/) | 6:38 | start · end | 2 | ▶ soon |
